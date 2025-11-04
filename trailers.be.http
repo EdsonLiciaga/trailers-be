@@ -1,0 +1,6 @@
+@trailers.be_HostAddress = http://localhost:5169
+
+GET {{trailers.be_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
